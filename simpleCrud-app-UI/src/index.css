@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root{
+    margin: 0;
+    padding: 0;
+}
+
+input{
+    border: 2px solid rgb(0, 255, 0);
+    margin-left: 10px;
+}
+
+th{
+    width: 200px;
+    height: 50px;
+    border: 2px solid;
+}
+
+td{
+    width: 200px;
+    height: 50px;
+    border: 2px solid;
+}
+
+.p{
+    padding-left: 20px;
+}
